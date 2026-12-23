@@ -1,0 +1,23 @@
+FilaDock Firmware 0.7.37 – Lizenzen
+===================================
+
+FilaDock-Firmware © 2026 printyet. Kostenlos für den privaten, nicht kommerziellen Gebrauch.
+Weitergabe der unveränderten Dateien mit Verweis auf die Originalseite erlaubt.
+
+Enthaltene Software von Dritten (Lizenztexte im Ordner lizenzen/):
+
+- Arduino-ESP32 Core 3.3.11 (Espressif Systems) – LGPL-2.1
+  Quelltext: https://github.com/espressif/arduino-esp32/tree/3.3.11
+  Nach LGPL-2.1 Abschnitt 6 stellen wir auf Anfrage die Objektdateien der Anwendung bereit,
+  damit sie gegen eine geänderte Fassung der Bibliothek neu gebunden werden kann
+  (Anfrage über die Kommentare der Modellseite, gültig für drei Jahre ab Veröffentlichung).
+- ESP-IDF (Espressif Systems) – Apache-2.0
+- LVGL 9.6.0 – MIT (lizenzen/lvgl_MIT.txt), mit der Schrift Montserrat (SIL OFL 1.1)
+- NimBLE-Arduino 2.5.2 – Apache-2.0 (lizenzen/NimBLE-Arduino_Apache-2.0.txt)
+- GFX Library for Arduino 1.6.9 – BSD (lizenzen/GFX_Library_for_Arduino_BSD.txt)
+- ArduinoJson 7.4.3 – MIT (lizenzen/ArduinoJson_MIT.txt)
+- HX711 Arduino Library – MIT (lizenzen/HX711_Arduino_Library_MIT.txt)
+- Space Grotesk (Florian Karsten) – SIL OFL 1.1 (lizenzen/SpaceGrotesk_OFL.txt)
+- Liberation Sans (Red Hat) – SIL OFL 1.1
+
+OpenPrintTag ist ein offenes Datenformat von Prusa Research.
