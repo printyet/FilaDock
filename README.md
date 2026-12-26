@@ -6,7 +6,7 @@
 
 Der FilaDock ist eine Spulenwaage mit Touch-Display. Spule draufstellen, und er liest den [OpenPrintTag](https://openprinttag.org) in der Nabe, wiegt den Rest und schreibt ihn zurück auf den Tag.
 
-Hier liegt nur die fertige Firmware. Druckteile, Teileliste, Verkabelung und Zusammenbau stehen auf der [Modellseite bei Printables](https://www.printables.com/model/1961554).
+Hier liegt nur die fertige Firmware. Druckteile, Teileliste, Verkabelung und Zusammenbau stehen auf den Modellseiten bei [Printables](https://www.printables.com/model/1961554) und [MakerWorld](https://makerworld.com/models/3920398).
 
 ## Herunterladen
 
@@ -40,7 +40,7 @@ Die Firmware ist für private, nicht kommerzielle Nutzung kostenlos. Weitergeben
 
 FilaDock is a spool scale with a touch display. Put a spool on it and it reads the [OpenPrintTag](https://openprinttag.org) in the hub, weighs what is left and writes it back to the tag. The interface can be switched to English.
 
-This repository only holds the compiled firmware. Printed parts, parts list, wiring and assembly are on the [Printables model page](https://www.printables.com/model/1961554).
+This repository only holds the compiled firmware. Printed parts, parts list, wiring and assembly are on the [Printables](https://www.printables.com/model/1961554) and [MakerWorld](https://makerworld.com/models/3920398) model pages.
 
 1. Download the file from [**Releases**](../../releases/latest)
 2. Open <https://espressif.github.io/esptool-js/> in Chrome or Edge, plug in the display and click **Connect**
